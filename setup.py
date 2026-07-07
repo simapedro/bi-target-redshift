@@ -29,7 +29,7 @@ setup(name="pipelinewise-target-redshift",
                 "pylint==2.4.2",
                 "pytest==5.3.0",
                 "mock==3.0.5",
-                "coverage==4.5.4"
+                "coverage==7.15.0"
             ]
       },
       entry_points="""
